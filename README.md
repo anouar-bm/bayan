@@ -26,5 +26,5 @@ bayane report --date 2026-03-21
 ## npm package
 
 ```bash
-npm install -g @anouar-bm/bayane
+npm install -g bayane
 ```
