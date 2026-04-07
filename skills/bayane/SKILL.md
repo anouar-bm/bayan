@@ -10,15 +10,15 @@ Use the `bayane` CLI to answer questions about hospital satisfaction survey data
 ## Install
 
 ```bash
-npx skills add anouar-bm/bayane
+npx skills add bayane
 ```
 
 ## First-time setup
 
-If `bayane` is not configured, run setup interactively:
+If `bayane` is not configured, run login:
 ```bash
-bayane setup
-# prompts for API URL and API key (sk_...)
+bayane login
+# opens browser for authentication
 ```
 
 Config is saved to `~/.health-survey-rc`. Check current config with:
@@ -66,7 +66,7 @@ Default save path: `report-<date>.pdf` in current directory.
 - **For stats questions**: run `bayane stats` with the appropriate period, then summarize: total responses, average score, NPS, and call out the best and worst performing services.
 - **For alert questions**: run `bayane alerts` and list each alert with its service and date. If none, reassure the user.
 - **For report requests**: run `bayane report --latest` unless a specific date is given. Confirm where the file was saved.
-- **If the CLI isn't set up**: guide the user through `bayane setup` before proceeding.
+- **If the CLI isn't set up**: guide the user through `bayane login` before proceeding.
 - **If a command fails**: show the error and suggest checking config with `bayane whoami`.
 
 ## Tips
@@ -75,4 +75,4 @@ Default save path: `report-<date>.pdf` in current directory.
 - Scores are out of 10; NPS ranges from -100 to +100
 - Critical alerts are flagged by the system for low scores or specific complaint types
 - Always use the Bash tool to run commands
-- Install globally: `npm install -g @anouar-bm/bayane`
+- Install globally: `npm install -g bayane`
